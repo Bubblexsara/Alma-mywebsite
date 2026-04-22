@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cake Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sweet Creations: 6 Classic Cakes</h1>
+        <p>Click an image to reveal the secret recipe!</p>
+    </header>
+
+    <main class="cake-grid">
+    <div class="cake-card" onclick="openRecipe('Chocolate Lava', 'Melt butter and chocolate, whisk eggs/sugar, fold in flour. Bake at 200°C for 12 mins.')">
+       <img src="https://cdn.pixabay.com/photo/2016/11/22/18/52/cake-1850011_1280.jpg" alt="Chocolate Lava Cake">
+       <h3>Chocolate Lava Cake</h3>
+    </div>
+
+        <div class="cake-card" onclick="openRecipe('Classic Cheesecake', 'Mix graham cracker crust. Beat cream cheese, sugar, and eggs. Bake in water bath.')">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400" alt="Cheesecake">
+            <h3>New York Cheesecake</h3>
+        </div>
+
+        <div class="cake-card" onclick="openRecipe('Red Velvet', 'Cream butter and sugar. Add cocoa, red dye, and buttermilk. Frost with cream cheese.')">
+            <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=400" alt="Red Velvet">
+            <h3>Red Velvet</h3>
+        </div>
+
+        <div class="cake-card" onclick="openRecipe('Victoria Sponge', 'Equal parts butter, sugar, flour, and eggs. Layer with jam and double cream.')">
+            <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?w=400" alt="Victoria Sponge">
+            <h3>Victoria Sponge</h3>
+        </div>
+
+        <div class="cake-card" onclick="openRecipe('Carrot Cake', 'Grate carrots, mix with oil, walnuts, and cinnamon. Bake and top with lemon zest frosting.')">
+            <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400" alt="Carrot Cake">
+            <h3>Classic Carrot Cake</h3>
+        </div>
+
+        <div class="cake-card" onclick="openRecipe('Lemon Drizzle', 'Whisk lemon zest into batter. While hot, pour lemon juice and sugar glaze over the top.')">
+            <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=400" alt="Lemon Drizzle">
+            <h3>Lemon Drizzle</h3>
+        </div>
+    </main>
+
+    <div id="recipeModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
